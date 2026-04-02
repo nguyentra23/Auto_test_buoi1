@@ -1,0 +1,56 @@
+Bài 2:
+1. Cucumber using Serenity BDD and Screenplay: https://serenity-bdd.github.io/docs/tutorials/cucumber-screenplay
+--- Cucumber kết hợp với Serenity BDD và Screenplay là một bộ framework dùng để kiểm thử theo hướng hành vi.
+Framework này giúp mô tả test case dưới dạng ngôn ngữ tự nhiên, dễ hiểu cho cả tester, BA và developer.
+--- Thành phần chính:
+- Cucumber: Cho phép viết test bằng ngôn ngữ Gherkin với cú pháp: Given – When – Then
+- Serenity BDD: Hỗ trợ quản lý test và sinh báo cáo chi tiết, trực quan
+- Screenplay Pattern: Mô hình thiết kế giúp tổ chức code rõ ràng, dễ bảo trì, tập trung vào “actor” và “hành động”
+--- Đặc điểm nổi bật:
+- Viết test gần với ngôn ngữ tự nhiên
+- Tách biệt rõ ràng giữa nghiệp vụ và code
+- Có hệ thống report chi tiết, đẹp
+- Dễ mở rộng cho dự án lớn
+--- Nên dùng khi:
+- Dự án lớn, nhiều bên tham gia (BA, tester, dev)
+- Cần mô tả rõ nghiệp vụ
+- Cần báo cáo test chi tiết
+
+2. Playwright
+--- Playwright là framework automation test hiện đại được phát triển bởi Microsoft, dùng để kiểm thử ứng dụng web
+trên nhiều trình duyệt.
+--- Đặc điểm nổi bật
+- Hỗ trợ nhiều trình duyệt: Chrome, Firefox, Safari
+- Hỗ trợ nhiều ngôn ngữ: JavaScript / TypeScript, Python, Java, .NET
+--- Nên dùng khi:
+- Dự án cần tốc độ test nhanh
+- Test đa trình duyệt
+- CI/CD pipeline
+- Test UI + API cùng lúc
+
+
+Bài 3:
+1. Automation test là gì?
+---Automation Test (kiểm thử tự động) là việc sử dụng tool/script (code) để tự động thực hiện quá trình xử
+lý tự động các bước thực hiện một test case
+
+2. Tại sao cần auto test?
+---Bởi vì:
+- Nhanh: Test tự động nhanh hơn nhiều so với test thủ công
+- Chi phí thấp: Tiết kiệm thời gian, chí phí và nhân lực về lâu về dài nếu áp dụng đúng cách
+- Độ tin cậy cao: Ít sai sót do con người, kết quả ổn định
+- Khả năng lặp: Có thể chạy lại nhiều lần với dữ liệu khác nhau
+- Khả năng tái sử dụng: Script có thể dùng lại cho nhiều phiên bản hệ thống khác nhau
+
+3. Khi nào cần chạy kịch bản auto test
+---Nên dùng auto test khi:
+- Việc test lặp đi lặp lại nhiều lần, test hồi quy
+- Các chức năng ổn định và ít thay đổi về UI
+- Test trên nhiều môi trường
+
+4. Có mấy loại selenium? Kể tên?
+--- Có 4 loại selenium, bao gồm
+- Selenium IDE: Record & playback, không cần code, phù hợp người mới
+- Selenium WebDriver: Viết code để điều khiển trình duyệt, dùng phổ biến nhất
+- Selenium Grid: Chạy test song song trên nhiều máy/trình duyệt
+- Selenium RC (Remote Control): Công cụ cũ, đã bị thay thế bởi WebDriver
